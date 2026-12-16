@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VQA Tool: hướng dẫn lập hồ sơ quy hoạch</title>
+<meta name="description" content="Hướng dẫn sử dụng VQA Tool: bộ công cụ trên Excel, AutoCAD và Word giúp tự lập hồ sơ quy hoạch theo Thông tư 16, từ tạo dự án đến đóng gói hồ sơ nộp.">
+<link rel="icon" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="brand" href="/">VQA Tool</a><nav aria-label="Trang">
+<a href="/" aria-current="page">Trang chủ</a><a href="/huong-dan/">Hướng dẫn</a><a href="/bang-tra-nhanh/">Bảng tra nhanh</a><a href="/tai-bo-chuan-tt16/">Bộ chuẩn TT16</a></nav></div></header>
+<main>
+<div class="hero"><div class="wrap">
+<h1>VQA Tool</h1>
+<p class="lead">Bộ công cụ chạy trên Excel, AutoCAD và Word để lập hồ sơ quy hoạch theo Thông tư 16: tạo dự án, nạp dữ liệu, dựng bản vẽ, tính số liệu, xuất thuyết minh và văn bản, kiểm tra rồi đóng gói hồ sơ nộp.</p>
+<a class="btn" href="/huong-dan/">Mở hướng dẫn từng bước</a><a class="btn alt" href="/bang-tra-nhanh/">Bảng tra nhanh (PDF)</a>
+</div></div>
+<section><div class="wrap">
+<h2>Bắt đầu từ đâu</h2>
+<div class="grid">
+<div class="card"><h3>Hướng dẫn tương tác</h3><p>10 chặng, 85 bước, từ cài đặt máy đến đóng gói hồ sơ. Mỗi bước ghi rõ bấm nút nào hay gõ lệnh gì, chạy ở đâu và kết quả đúng trông thế nào. Có lọc, tìm và ô đánh dấu bước đã làm.</p><a class="go" href="/huong-dan/">Xem hướng dẫn</a></div>
+<div class="card"><h3>Bảng tra nhanh</h3><p>Hai trang A4 để in và để cạnh màn hình: thứ tự công việc, lệnh, file trung gian, lỗi hay gặp.</p><a class="go" href="/bang-tra-nhanh/">Xem và tải PDF</a></div>
+<div class="card"><h3>Bộ chuẩn TT16</h3><p>Bộ layer, đường nét và mẫu hatch theo Thông tư 16 để vẽ phương án. Công cụ nhận diện lô đất dựa vào bộ này.</p><a class="go" href="/tai-bo-chuan-tt16/">Trang tải</a></div>
+</div>
+</div></section>
+<section><div class="wrap">
+<h2>10 chặng của một bộ hồ sơ</h2>
+<ol class="steps">
+<li>Cài đặt bộ công cụ VQA Tool (một lần cho mỗi máy)</li>
+<li>Tạo dự án, nạp dữ liệu đầu vào</li>
+<li>Ranh, nền địa hình, địa chính, ảnh vệ tinh</li>
+<li>Lập phương án và hoàn thiện bản vẽ sử dụng đất quy hoạch</li>
+<li>Bản vẽ tổng mặt bằng và số liệu</li>
+<li>Layout, khung tên, xuất PDF</li>
+<li>Các bản vẽ còn lại</li>
+<li>Thuyết minh và văn bản</li>
+<li>Kiểm tra hồ sơ</li>
+<li>Đóng gói hồ sơ nộp</li>
+</ol>
+<p class="note">Hướng dẫn hiện viết đầy đủ cho hồ sơ quy hoạch tổng mặt bằng. Các loại quy hoạch khác sẽ bổ sung dần.</p>
+</div></section>
+<section><div class="wrap">
+<h2>Phần mềm cần có</h2>
+<div class="scroll"><table>
+<thead><tr><th>Phần mềm</th><th>Dùng để</th><th>Bắt buộc</th></tr></thead>
+<tbody>
+<tr><td>Windows 10 hoặc 11, 64-bit</td><td>Chạy Excel, AutoCAD, script cài đặt</td><td>Có</td></tr>
+<tr><td>AutoCAD bản đầy đủ hoặc Civil 3D (không dùng được AutoCAD LT)</td><td>Mọi lệnh bản vẽ, ribbon VQA Tool</td><td>Có</td></tr>
+<tr><td>Microsoft Excel 2021 trở lên</td><td>Add-in VQA, file dữ liệu dự án, xuất văn bản</td><td>Có</td></tr>
+<tr><td>Microsoft Word 2021 trở lên</td><td>Mở, sửa thuyết minh và văn bản xuất ra</td><td>Có</td></tr>
+<tr><td>Microsoft PowerPoint 2021 trở lên</td><td>Báo cáo trình chiếu</td><td>Chỉ khi làm báo cáo</td></tr>
+<tr><td>Windows PowerShell 5.1 (có sẵn)</td><td>Ảnh vệ tinh, sơ đồ vị trí</td><td>Có</td></tr>
+<tr><td>Python 3 với openpyxl, python-docx</td><td>Kiểm tra hồ sơ bằng script</td><td>Không</td></tr>
+<tr><td>Kết nối Internet</td><td>Ảnh vệ tinh, sơ đồ vị trí</td><td>Chỉ khi chạy các lệnh đó</td></tr>
+</tbody></table></div>
+</div></section>
+</main>
+<footer><div class="wrap">VQA Tool, bộ công cụ lập hồ sơ quy hoạch trên Excel, AutoCAD và Word. Trang hướng dẫn cập nhật ngày 16/12/2026.</div></footer>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vqatool.sotaycuaan.com/sitemap.xml
