@@ -1,8 +1,8 @@
-:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#123542);--land:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#e6eef0);--mute:light-dark(#55656e,#9fb2ba);--line:light-dark(#d9dccb,#21404d);--card:light-dark(#ffffff,#132a35);--route:#d6127e;--auto:light-dark(#1f7287,#5cc3da)}
+:root{color-scheme:light dark;--sea:light-dark(#eaf3ec,#17301f);--land:light-dark(#fafcf9,#0e1a13);--ink:light-dark(#1f2a24,#e8f0ea);--mute:light-dark(#6b7a70,#a3b5a8);--line:light-dark(#d5e3d8,#24402e);--card:light-dark(#ffffff,#152a1d);--route:#3f7f55;--auto:light-dark(#3f7f55,#7fc497);--accent:#e38b32;--dark:#1e3a2a}
 *{box-sizing:border-box}
 body{margin:0;background:var(--land);color:var(--ink);font:17px/1.6 Overpass,system-ui,sans-serif}
 a{color:var(--auto)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--route);outline-offset:2px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 h1,h2,h3{font-weight:800;line-height:1.15;margin:0 0 12px}
 h1{font-size:clamp(32px,5vw,52px)}
 h2{font-size:clamp(22px,3vw,30px)}
@@ -22,8 +22,12 @@ section{padding-block:clamp(28px,4vw,48px)}
 .card{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column}
 .card p{color:var(--mute);font-size:16px}
 .card .go{margin-top:auto;font-weight:700}
-.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:24px;background:var(--ink);color:var(--land);font-weight:700;text-decoration:none;margin:6px 8px 6px 0}
-.btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--ink)}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:24px;background:var(--route);color:var(--land);font-weight:700;text-decoration:none;margin:6px 8px 6px 0}
+.btn.alt{background:transparent;color:var(--route);border:1.5px solid var(--route)}
+.btn{color:#fff}
+.hero h1{color:var(--route)}
+.card{border-top:4px solid var(--route)}
+th{color:var(--ink)}
 ol.steps{padding-left:22px;max-width:70ch}
 ol.steps li{margin-bottom:8px}
 table{border-collapse:collapse;width:100%;font-size:15px;background:var(--card)}
